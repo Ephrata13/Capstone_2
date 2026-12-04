@@ -17,4 +17,4 @@ This project analyzes EmporiUm in-store sales data for the **Florida** and **Tex
 Open the notebook in Jupyter and select **Kernel → Restart Kernel and Run All Cells**.
 
 ## Video Demo
-[Link coming soon]
+[Watch the video demo](Mulugeta_Capstone2_Video.mp4.mp4)
